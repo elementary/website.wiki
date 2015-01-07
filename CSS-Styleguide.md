@@ -16,7 +16,7 @@
 
 # Examples
 
-`// Example of good basic formatting practices
+` // Example of good basic formatting practices
 .styleguide-format {
   color: #000;
   background-color: rgba(0, 0, 0, .5);
@@ -36,4 +36,4 @@
 }
 .good {
   margin-bottom: 20px;
-}`
+} `
