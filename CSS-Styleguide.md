@@ -16,25 +16,24 @@
 
 # Examples
 
-`// Example of good basic formatting practices`
-`.styleguide-format {`
-  `color: #000;`
-  `background-color: rgba(0, 0, 0, .5);`
-  `border: 1px solid #0f0;`
-`}`
+    // Example of good basic formatting practices
+    .styleguide-format {
+        color: #000;
+        background-color: rgba(0, 0, 0, .5);
+        border: 1px solid #0f0;
+    }
 
-`// Example of individual selectors getting their own lines (for error reporting)`
-`.multiple,`
-`.classes,`
-`.get-new-lines {`
-  `display: block;`
-`}`
+    // Example of individual selectors getting their own lines (for error reporting)
+    .multiple,
+    .classes,
+    .get-new-lines {
+        display: block;
+    }
 
-`// Avoid unnecessary shorthand declarations`
-`.not-so-good {`
-  `margin: 0 0 20px;`
-`}`
-
-`.good {`
-  `margin-bottom: 20px;`
-`}`
+    // Avoid unnecessary shorthand declarations
+    .not-so-good {
+        margin: 0 0 20px;
+    }
+    .good {
+        margin-bottom: 20px;
+    }
