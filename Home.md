@@ -1,4 +1,4 @@
-# elementaryos.org MVP
+# elementary.io MVP
 
 We're starting from scratch. Basically this site needs to cater to a few different types of people:
 
