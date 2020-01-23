@@ -15,3 +15,9 @@ We'd like to move away from Google Analytics. We launched our [blog](https://blo
 - Never store plain IPs; hash them? Would prevent easily seeing IPs, but wouldn't prevent checking a specific IP against the dataset
 - No cookies; trade "perfect" per-user tracking for more privacy
 - As little JS as needed; lean on server-side to do most of the analytics and JS to fill in any more info
+
+## Other notes
+
+- Should probably be hosted on its own subdomain, i.e. `x.elementary.io`
+- Query/ping it from main domain, blog domain, appcenter domain
+- Fill in relevant data via GET attributes? Is that leaky?
