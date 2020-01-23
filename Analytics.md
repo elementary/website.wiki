@@ -9,6 +9,9 @@ We'd like to move away from Google Analytics. We launched our [blog](https://blo
   - Page loaded
   - Language
   - Browser/OS info?
+- Front-end for viewing data
+  - Honestly I'm fine manually querying things to start
+  - Eventually a simple dashboard with authentication and some pretty charts :)
 
 ## Ideas re: how to keep it privacy-respecting as possible:
 
