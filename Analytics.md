@@ -7,6 +7,7 @@ We'd like to move away from Google Analytics. We launched our [blog](https://blo
   - Download method (torrent vs. direct link)
 - Page hits (Helps measure overall traffic) _← Cloudflare doesn't distinguish between domains or give much info_
   - Page loaded
+  - Referrer
   - Language
   - Browser/OS info?
 - Front-end for viewing data
